@@ -11,5 +11,5 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install -r requirements.txt
-      - run: pytest -q
+      - run: python -m pytest -q tests
       - run: python etl.py --assets data/assets.csv --usage data/usage.json --db /tmp/integration.db --log /tmp/etl.log
